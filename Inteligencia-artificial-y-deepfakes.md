@@ -1,0 +1,3 @@
+****El Fraude Millonario en Hong Kong (2024)****
+
+En enero de 2024, un empleado financiero de la firma multinacional de ingeniería Arup en Hong Kong recibió una instrucción confidencial supuestamente enviada por el Director Financiero (CFO) desde el Reino Unido. Aunque inicialmente sospechó de phishing, sus dudas se disiparon al ser invitado a una videoconferencia grupal donde vio y escuchó al CFO junto a otros colegas. Convencido por la autenticidad audiovisual, ejecutó las transferencias solicitadas.
